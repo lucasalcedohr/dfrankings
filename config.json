@@ -1,7 +1,0 @@
-{
-  "circuitUrl": "PASTE_THE_TABROOM_CIRCUIT_PAGE_URL_HERE",
-  "tournamentIds": [],
-  "excludeIds": [],
-  "includeIds": [],
-  "excludeNamePatterns": ["internal", "practice", "scrimmage", "intramural"]
-}
