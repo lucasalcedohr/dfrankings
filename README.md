@@ -1,2 +1,0 @@
-# dfratings
-dominican forensic ratings
